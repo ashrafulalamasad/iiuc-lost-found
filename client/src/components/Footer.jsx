@@ -88,7 +88,7 @@ const Footer = () => {
         reserved. <br />
         Made by{" "}
         <a
-          href="https://ashraful.tech"
+          href="https://ashraf.dev.bd"
           target="_blank"
           rel="noopener noreferrer"
           className="text-green-700 hover:underline font-semibold"
